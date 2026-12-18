@@ -27,7 +27,7 @@
       </fileDesc>
       <encodingDesc xml:id="enk7a3v2">
          <appInfo xml:id="aj4hxxa1">
-            <application xml:id="aw9t1wq1" enddate="2026-12-18T10:51:16" startdate="2026-01-19T18:23:40" version="1.8.0">
+            <application xml:id="aw9t1wq1" enddate="2026-12-18T10:59:11" startdate="2026-01-19T18:23:40" version="1.8.0">
                <name xml:id="ng2iyg3">mei-friend</name>
                <p xml:id="psgd3rj2">First edit by mei-friend 1.2.9.</p>
             </application>
@@ -88,8 +88,12 @@
                 <sb xml:id="sdhill5"/>
                 <rest xml:id="rhnmelj2" dur="brevis" facs="#zr4gd6v1"/>
                 <barLine xml:id="blzo2bq2" form="dashed"/>
-                <note xml:id="n2uhpvu1" dur="semibrevis" oct="4" pname="g"/>
-                <note xml:id="n6ke7un1" dur="semibrevis" num="2" numbase="3" oct="5" pname="d"/>
+                 <note xml:id="n2uhpvu1" dur="semibrevis" oct="4" pname="g">
+                    <verse xml:id="voj49zc" n="1">
+                       <syl xml:id="sg4ibzt2">Kyrie</syl>
+                    </verse>
+                 </note>
+                 <note xml:id="n6ke7un1" dur="semibrevis" num="2" numbase="3" oct="5" pname="d"/>
                 <dot xml:id="dngbd9a1" form="aug"/>
                 <note xml:id="nebemtr1" dur="semiminima" oct="5" pname="c"/>
                 <note xml:id="nca5yfb1" dur="semiminima" oct="5" pname="d"/>
@@ -175,7 +179,11 @@
                 <note xml:id="ncrmsxr1" dur="semiminima" oct="4" pname="b"/>
                 <note xml:id="njx4q7s1" dur="minima" num="2" numbase="3" oct="4" pname="g"/>
                 <dot xml:id="dv7h9421" form="aug"/>
-                <note xml:id="nd0a1t2" dur="semiminima" oct="4" pname="e"/>
+                 <note xml:id="nd0a1t2" dur="semiminima" oct="4" pname="e">
+                    <verse xml:id="vgotna61" n="1">
+                       <syl xml:id="s888qrq1">leyson</syl>
+                    </verse>
+                 </note>
                 <note xml:id="nbxg2or2" dur="minima" oct="4" pname="f"/>
                 <barLine xml:id="bfpcb9r2" form="dashed"/>
                 <!-- In this case, not all voices reach the final note at the same time. 
@@ -190,7 +198,11 @@
             <staff xml:id="snf4j3k1" n="2">
               <layer xml:id="lhuktqi2">
                 <sb xml:id="sintr4b"/>
-                <note xml:id="nugxzww1" dur="semibrevis" oct="3" pname="g" facs="#z1kmsfe1"/>
+                 <note xml:id="nugxzww1" dur="semibrevis" facs="#z1kmsfe1" oct="3" pname="g">
+                    <verse xml:id="vbvud85" n="1">
+                       <syl xml:id="stq612u1">Kyrie</syl>
+                    </verse>
+                 </note>
                 <note xml:id="ng76ony2" dur="semibrevis" num="2" numbase="3" oct="4" pname="d"/>
                 <dot xml:id="ddkobdt2" form="aug"/>
                 <note xml:id="n2gz22j2" dur="semiminima" oct="4" pname="c"/>
@@ -288,9 +300,13 @@
                 <barLine xml:id="bu3gxia" form="dashed"/>
                 <note xml:id="nbuntty2" dur="minima" oct="4" pname="e"/>
                 <note xml:id="nefxyxn2" dur="minima" oct="4" pname="c"/>
-                <note xml:id="niu0cg61" dur="minima" oct="4" pname="e"/>
+                 <note xml:id="niu0cg61" dur="minima" oct="4" pname="e"/>
                 <note xml:id="nc3dndy1" dur="brevis" dur.quality="imperfecta" oct="4" pname="d"/>
-                <note xml:id="nwben5v2" dur="minima" oct="3" pname="b"/>
+                 <note xml:id="nwben5v2" dur="minima" oct="3" pname="b">
+                    <verse xml:id="vk58ivf" n="1">
+                       <syl xml:id="sbxpvoe1">leyson</syl>
+                    </verse>
+                 </note>
                 <note xml:id="nukteb41" dur="semibrevis" oct="4" pname="e">
                    <accid xml:id="as03w921" accid="f"/>
                 </note>
@@ -305,7 +321,11 @@
                   <barLine xml:id="bytjz6q2" form="dashed"/>
                   <rest xml:id="r9zwtsy2" dur="brevis"/>
                   <barLine xml:id="b0kdkpx1" form="dashed"/>
-                  <note xml:id="nnapqox1" dur="semibrevis" oct="3" pname="g"/>
+                  <note xml:id="nnapqox1" dur="semibrevis" oct="3" pname="g">
+                     <verse xml:id="vd9gx3w2" n="1">
+                        <syl xml:id="spaslp11">Kyrie</syl>
+                     </verse>
+                  </note>
                   <note xml:id="n28bz4k1" dur="semibrevis" num="2" numbase="3" oct="4" pname="d"/>
                   <dot xml:id="dzznejh1" form="aug"/>
                   <note xml:id="nmzy9vc" dur="semiminima" oct="4" pname="c"/>
@@ -357,7 +377,11 @@
                   <dot xml:id="dvm9tvq2" form="aug"/>
                   <note xml:id="n6rs9i31" dur="semiminima" oct="3" pname="b"/>
                   <note xml:id="nipfo8j1" dur="minima" oct="3" pname="g"/>
-                  <note xml:id="n51gqfw2" dur="minima" oct="3" pname="b"/>
+                  <note xml:id="n51gqfw2" dur="minima" oct="3" pname="b">
+                     <verse xml:id="va1h6ge" n="1">
+                        <syl xml:id="sq31los1">leyson</syl>
+                     </verse>
+                  </note>
                   <note xml:id="n3jxqiw2" dur="semibrevis" oct="3" pname="a"/>
                   <barLine xml:id="biae4vd" form="dashed"/>
                   <note xml:id="n4z189b" dur="longa" num="3" numbase="4" oct="3" pname="g"/>
@@ -370,7 +394,11 @@
                 <rest xml:id="r3gkxgs1" dur="longa" facs="#zs5xyqo1"/>
                 <rest xml:id="rakk1jj1" dur="longa" loc="2"/>
                 <barLine xml:id="bd83ii5" form="dashed"/>
-                <note xml:id="nkvwxw1" dur="semibrevis" oct="3" pname="d"/>
+                 <note xml:id="nkvwxw1" dur="semibrevis" oct="3" pname="d">
+                    <verse xml:id="vv7146a1" n="1">
+                       <syl xml:id="s9lfxo3">Kyrie</syl>
+                    </verse>
+                 </note>
                 <note xml:id="nv9sqj41" dur="semibrevis" num="2" numbase="3" oct="3" pname="a"/>
                 <dot xml:id="dct1nyd1" form="aug"/>
                 <note xml:id="nagpqo01" dur="semiminima" oct="3" pname="g"/>
@@ -426,9 +454,13 @@
                 <note xml:id="npzy19i2" dur="minima" num="2" numbase="3" oct="3" pname="g"/>
                 <dot xml:id="die4zxz2" form="aug"/>
                 <note xml:id="nxi8kwi2" dur="semiminima" oct="3" pname="e"/>
-                <note xml:id="n09zg4f" dur="minima" oct="3" pname="f"/>
+                 <note xml:id="n09zg4f" dur="minima" oct="3" pname="f"/>
                 <ligature xml:id="lgs8a4s1" form="obliqua">
-                   <note xml:id="nlx4ay2" dur="semibrevis" oct="3" pname="g"/>
+                   <note xml:id="nlx4ay2" dur="semibrevis" oct="3" pname="g">
+                      <verse xml:id="vd5z1ml2" n="1">
+                         <syl xml:id="sfikiek1" wordpos="i" con="d">ley</syl>
+                      </verse>
+                   </note>
                    <note xml:id="nudbwz61" dur="semibrevis" oct="3" pname="d"/>
                 </ligature>
                 <barLine xml:id="bq1au9u1" form="dashed"/>
@@ -438,7 +470,11 @@
 							This is okay-ish because the final longa usually stands outside the mensural hierarchy anyway.
 							(AP)
 					  -->
-                <note xml:id="netkbxn2" dur="longa" oct="3" pname="g" num="6" numbase="7"/>
+                 <note xml:id="netkbxn2" dur="longa" num="6" numbase="7" oct="3" pname="g">
+                    <verse xml:id="vz6ezll1" n="1">
+                       <syl xml:id="sx4th16" wordpos="t">son</syl>
+                    </verse>
+                 </note>
                 <barLine xml:id="bihkdy3" form="dbl"/>
               </layer>
             </staff>
