@@ -27,7 +27,7 @@
       </fileDesc>
       <encodingDesc xml:id="enk7a3v2">
          <appInfo xml:id="aj4hxxa1">
-            <application xml:id="aw9t1wq1" enddate="2026-01-20T13:40:00" startdate="2026-01-19T18:23:40" version="1.2.9">
+            <application xml:id="aw9t1wq1" enddate="2026-12-18T10:18:40" startdate="2026-01-19T18:23:40" version="1.8.0">
                <name xml:id="ng2iyg3">mei-friend</name>
                <p xml:id="psgd3rj2">First edit by mei-friend 1.2.9.</p>
             </application>
@@ -35,6 +35,14 @@
       </encodingDesc>
    </meiHead>
  <music xml:id="mmbql1l1">
+    <facsimile xml:id="fli36jz1">
+       <surface xml:id="so05u0z1">
+          <graphic xml:id="gqou36r2" target="img/BE_1036_0058.jpg" width="0" height="0"/>
+       </surface>
+       <surface xml:id="sbg54q31">
+          <graphic xml:id="gde7zlu2" target="img/BE_1036_0059.jpg" width="0" height="0"/>
+       </surface>
+    </facsimile>
     <body xml:id="byqdeon1">
       <mdiv xml:id="mucchdw2">
         <score xml:id="sb4ak7c1">
@@ -59,6 +67,8 @@
             </staffGrp>
           </scoreDef>
           <section xml:id="sci0wya1" label="Kyrie I" n="1">
+             <pb facs="#so05u0z1"/>
+             <pb facs="#sbg54q31"/>
             <staff xml:id="s7uncg" n="1">
               <layer xml:id="lk4am96">
                 <rest xml:id="rhnmelj2" dur="brevis"/>
