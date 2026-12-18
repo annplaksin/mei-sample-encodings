@@ -6,14 +6,14 @@
       <fileDesc xml:id="fno61vz2">
          <titleStmt xml:id="teqwuzv2">
             <title xml:id="t46l68r2">M. Ave maris stella, Kyrie I</title>
-            <respStmt>
+            <respStmt xml:id="rk58wko1">
                <persName xml:id="jdp" role="composer" auth="GND" auth.uri="https://d-nb.info/gnd/" codedval="118524895">Josquin des pres</persName>
                <persName xml:id="ap" auth="GND" auth.uri="https://d-nb.info/gnd/" codedval="1229022201" role="encoder">Anna Plaksin</persName>
             </respStmt>
          </titleStmt>
          <pubStmt xml:id="po0879n2">
-            <availability>
-               <useRestrict auth.uri="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</useRestrict>
+            <availability xml:id="awldgqq1">
+               <useRestrict xml:id="uyy0x6w2" auth.uri="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</useRestrict>
             </availability>
          </pubStmt>
          <sourceDesc xml:id="s8yv1lp2">
@@ -27,7 +27,7 @@
       </fileDesc>
       <encodingDesc xml:id="enk7a3v2">
          <appInfo xml:id="aj4hxxa1">
-            <application xml:id="aw9t1wq1" enddate="2026-12-18T10:18:40" startdate="2026-01-19T18:23:40" version="1.8.0">
+            <application xml:id="aw9t1wq1" enddate="2026-12-18T10:42:14" startdate="2026-01-19T18:23:40" version="1.8.0">
                <name xml:id="ng2iyg3">mei-friend</name>
                <p xml:id="psgd3rj2">First edit by mei-friend 1.2.9.</p>
             </application>
@@ -37,10 +37,18 @@
  <music xml:id="mmbql1l1">
     <facsimile xml:id="fli36jz1">
        <surface xml:id="so05u0z1">
-          <graphic xml:id="gqou36r2" target="img/BE_1036_0058.jpg" width="0" height="0"/>
+          <graphic xml:id="gqou36r2" target="img/BE_1036_0058.jpg" width="1107" height="1718"/>
+          <zone xml:id="zr4gd6v1" lrx="937" lry="454" type="rest" ulx="602" uly="294"/>
+          <zone xml:id="z6sfokr2" lrx="945" lry="573" type="sb" ulx="601" uly="456"/>
+          <zone xml:id="zbsn7x5" lrx="950" lry="737" type="sb" ulx="602" uly="615"/>
+          <zone xml:id="zqmtlic1" lrx="864" lry="889" type="sb" ulx="237" uly="735"/>
+          <zone xml:id="ztlvieo1" lrx="940" lry="1057" type="layer" ulx="582" uly="895"/>
+          <zone xml:id="zbe1ih6" lrx="940" lry="1150" type="sb" ulx="578" uly="1054"/>
+          <zone xml:id="zecnnye1" lrx="789" lry="1295" type="sb" ulx="238" uly="1185"/>
        </surface>
        <surface xml:id="sbg54q31">
-          <graphic xml:id="gde7zlu2" target="img/BE_1036_0059.jpg" width="0" height="0"/>
+          <graphic xml:id="gde7zlu2" target="img/BE_1036_0059.jpg" width="1106" height="1715"/>
+          <zone xml:id="z1kmsfe1" lrx="875" lry="357" type="sb" ulx="495" uly="211"/>
        </surface>
     </facsimile>
     <body xml:id="byqdeon1">
@@ -67,10 +75,11 @@
             </staffGrp>
           </scoreDef>
           <section xml:id="sci0wya1" label="Kyrie I" n="1">
-             <pb facs="#so05u0z1"/>
-             <pb facs="#sbg54q31"/>
+             <pb xml:id="plx4hxd1" facs="#so05u0z1"/>
+             <pb xml:id="pfijb0h" facs="#sbg54q31"/>
             <staff xml:id="s7uncg" n="1">
               <layer xml:id="lk4am96">
+                <sb xml:id="sdhill5" facs="#zr4gd6v1"/>
                 <rest xml:id="rhnmelj2" dur="brevis"/>
                 <barLine xml:id="blzo2bq2" form="dashed"/>
                 <note xml:id="n2uhpvu1" dur="semibrevis" oct="4" pname="g"/>
@@ -92,7 +101,7 @@
                 <note xml:id="nje6abb1" dur="semibrevis" oct="5" pname="e"/>
                 <custos xml:id="crnctg81" oct="5" pname="f"/>
                 <barLine xml:id="bwp472m2" form="dashed"/>
-                <sb xml:id="sskjwoi2"/>
+                <sb xml:id="sskjwoi2" facs="#z6sfokr2"/>
                 <note xml:id="nlpdhfj2" dur="minima" num="2" numbase="3" oct="5" pname="f"/>
                 <dot xml:id="dc873dh" form="aug"/>
                 <note xml:id="nv851me" dur="fusa" oct="5" pname="e"/>
@@ -113,7 +122,7 @@
                 <note xml:id="ntgpf941" dur="semibrevis" oct="5" pname="c"/>
                 <custos xml:id="c049gg61" oct="4" pname="b"/>
                 <barLine xml:id="bqjsx371" form="dashed"/>
-                <sb xml:id="s7mc9kv2"/>
+                 <sb xml:id="s7mc9kv2" facs="#zbsn7x5"/>
                 <note xml:id="nu1grab1" dur="semibrevis" oct="4" pname="b"/>
                 <note xml:id="n4ytuvj1" dur="minima" oct="4" pname="a"/>
                 <note xml:id="nmi4n9b" dur="semibrevis" oct="4" pname="a"/>
@@ -130,7 +139,7 @@
                 <note xml:id="n97fdnl2" dur="semiminima" oct="5" pname="c"/>
                 <note xml:id="n6jmy7b1" dur="minima" oct="4" pname="a"/>
                 <custos xml:id="cxm3sgz1" oct="4" pname="g"/>
-                <sb xml:id="sidirtf"/>
+                 <sb xml:id="sidirtf" facs="#zqmtlic1"/>
                 <note xml:id="n2sywj4" dur="minima" oct="4" pname="g"/>
                 <note xml:id="nbmgfy11" dur="semibrevis" oct="4" pname="b"/>
                 <note xml:id="n3jvano2" dur="semiminima" oct="4" pname="a"/>
@@ -174,6 +183,7 @@
             </staff>
             <staff xml:id="snf4j3k1" n="2">
               <layer xml:id="lhuktqi2">
+                 <sb xml:id="sintr4b" facs="#z1kmsfe1"/>
                 <note xml:id="nugxzww1" dur="semibrevis" oct="3" pname="g"/>
                 <note xml:id="ng76ony2" dur="semibrevis" num="2" numbase="3" oct="4" pname="d"/>
                 <dot xml:id="ddkobdt2" form="aug"/>
@@ -283,74 +293,70 @@
               </layer>
             </staff>
             <staff xml:id="suh0azq2" n="3">
-              <layer xml:id="l8riwvv1">
-                <rest xml:id="r30ot3r1" dur="maxima"/>
-                <barLine xml:id="bytjz6q2" form="dashed"/>
-                <rest xml:id="r9zwtsy2" dur="brevis"/>
-                <barLine xml:id="b0kdkpx1" form="dashed"/>
-                <note xml:id="nnapqox1" dur="semibrevis" oct="3" pname="g"/>
-                <note xml:id="n28bz4k1" dur="semibrevis" num="2" numbase="3" oct="4" pname="d"/>
-                <dot xml:id="dzznejh1" form="aug"/>
-                <note xml:id="nmzy9vc" dur="semiminima" oct="4" pname="c"/>
-                <note xml:id="nlhmz3i2" dur="semiminima" oct="4" pname="d"/>
-                <barLine xml:id="b6nr5w4" form="dashed"/>
-                <note xml:id="n32fjhv1" colored="true" dur="brevis" dur.quality="imperfecta" oct="4" pname="e"/>
-                <ligature xml:id="l2prypo1">
-                   <note xml:id="nszg50r1" colored="true" dur="semibrevis" oct="4" pname="c"/>
-                   <note xml:id="nr38hq71" colored="true" dur="semibrevis" oct="4" pname="d"/>
-                   <note xml:id="nfk3m7e" colored="true" dur="brevis" dur.quality="imperfecta" oct="4" pname="e"/>
-                </ligature>
-                <custos xml:id="c9mmfi21" oct="4" pname="e"/>
-                <barLine xml:id="btj40y5" form="dashed"/>
-                <sb xml:id="sqsa0tf"/>
-                <note xml:id="n1ixbxx2" dur="minima" num="2" numbase="3" oct="4" pname="e"/>
-                <dot xml:id="dpdl2i71" form="aug"/>
-                <note xml:id="nzdjjsa1" dur="semiminima" oct="4" pname="d"/>
-                <note xml:id="nvdskn4" dur="minima" oct="4" pname="e"/>
-                <note xml:id="ndybj6a1" dur="minima" oct="4" pname="f"/>
-                <note xml:id="ny4z6dy2" dur="semibrevis" oct="4" pname="g"/>
-                <barLine xml:id="bsscnig1" form="dashed"/>
-                <note xml:id="nrltkqg1" dur="minima" num="2" numbase="3" oct="4" pname="f"/>
-                <dot xml:id="d0jpmzl1" form="aug"/>
-                <note xml:id="ncf756e1" dur="semiminima" oct="4" pname="d"/>
-                <note xml:id="niyxagg" dur="minima" oct="4" pname="e"/>
-                <note xml:id="nmil5k6" dur="semibrevis" oct="4" pname="d"/>
-                <note xml:id="nqsz6vo1" dur="minima" oct="4" pname="c"/>
-                <custos xml:id="cj45a4q1" oct="4" pname="d"/>
-                <barLine xml:id="be55r8b" form="dashed"/>
-                <sb xml:id="s2eyuaa1"/>
-                <note xml:id="nyghhpt1" dur="semibrevis" oct="4" pname="d"/>
-                <rest xml:id="rtw994v1" dur="semibrevis"/>
-                <note xml:id="n763f5i1" dur="semibrevis" oct="4" pname="d"/>
-                <barLine xml:id="btr9age1" form="dashed"/>
-                <note xml:id="n055nwu2" dur="semibrevis" oct="4" pname="d"/>
-                <note xml:id="njxs5571" dur="minima" oct="3" pname="g"/>
-                <note xml:id="ndwpdo51" dur="minima" oct="3" pname="a"/>
-                <note xml:id="n5cs4u71" dur="semibrevis" oct="3" pname="b"/>
-                <barLine xml:id="bofbnd31" form="dashed"/>
-                <note xml:id="nd92yzo2" dur="minima" num="2" numbase="3" oct="4" pname="c"/>
-                <dot xml:id="d8ypfl3" form="aug"/>
-                <note xml:id="n0a1wvk1" dur="semiminima" oct="3" pname="b"/>
-                <note xml:id="ndddplt2" dur="minima" oct="3" pname="g"/>
-                <note xml:id="ndv6owf1" dur="minima" oct="3" pname="b"/>
-                <note xml:id="n8uynw2" dur="minima" oct="3" pname="a"/>
-                <note xml:id="ntnaj8u2" dur="minima" oct="3" pname="g"/>
-                <barLine xml:id="bw0aqnr2" form="dashed"/>
-                <note xml:id="nzgsg3e" dur="minima" num="2" numbase="3" oct="4" pname="c"/>
-                <dot xml:id="dvm9tvq2" form="aug"/>
-                <note xml:id="n6rs9i31" dur="semiminima" oct="3" pname="b"/>
-                <note xml:id="nipfo8j1" dur="minima" oct="3" pname="g"/>
-                <note xml:id="n51gqfw2" dur="minima" oct="3" pname="b"/>
-                <note xml:id="n3jxqiw2" dur="semibrevis" oct="3" pname="a"/>
-                <barLine xml:id="biae4vd" form="dashed"/>
-                <!-- In this case, not all voices reach the final note at the same time. 
-							This adjustment with num/numbase makes sure that the final notes end at the same time.
-							This is okay-ish because the final longa usually stands outside the mensural hierarchy anyway.
-							(AP)
-					  -->
-                <note xml:id="n4z189b" dur="longa" num="3" numbase="4" oct="3" pname="g"/>
-                <barLine xml:id="bocacp5" form="dbl"/>
-              </layer>
+               <layer xml:id="l8riwvv1" facs="#ztlvieo1">
+                  <sb xml:id="s0us2wf1"/>
+                  <rest xml:id="r30ot3r1" dur="maxima"/>
+                  <barLine xml:id="bytjz6q2" form="dashed"/>
+                  <rest xml:id="r9zwtsy2" dur="brevis"/>
+                  <barLine xml:id="b0kdkpx1" form="dashed"/>
+                  <note xml:id="nnapqox1" dur="semibrevis" oct="3" pname="g"/>
+                  <note xml:id="n28bz4k1" dur="semibrevis" num="2" numbase="3" oct="4" pname="d"/>
+                  <dot xml:id="dzznejh1" form="aug"/>
+                  <note xml:id="nmzy9vc" dur="semiminima" oct="4" pname="c"/>
+                  <note xml:id="nlhmz3i2" dur="semiminima" oct="4" pname="d"/>
+                  <barLine xml:id="b6nr5w4" form="dashed"/>
+                  <note xml:id="n32fjhv1" colored="true" dur="brevis" dur.quality="imperfecta" oct="4" pname="e"/>
+                  <ligature xml:id="l2prypo1">
+                     <note xml:id="nszg50r1" colored="true" dur="semibrevis" oct="4" pname="c"/>
+                     <note xml:id="nr38hq71" colored="true" dur="semibrevis" oct="4" pname="d"/>
+                     <note xml:id="nfk3m7e" colored="true" dur="brevis" dur.quality="imperfecta" oct="4" pname="e"/>
+                  </ligature>
+                  <custos xml:id="c9mmfi21" oct="4" pname="e"/>
+                  <barLine xml:id="btj40y5" form="dashed"/>
+                  <sb xml:id="sqsa0tf" facs="#zbe1ih6"/>
+                  <note xml:id="n1ixbxx2" dur="minima" num="2" numbase="3" oct="4" pname="e"/>
+                  <dot xml:id="dpdl2i71" form="aug"/>
+                  <note xml:id="nzdjjsa1" dur="semiminima" oct="4" pname="d"/>
+                  <note xml:id="nvdskn4" dur="minima" oct="4" pname="e"/>
+                  <note xml:id="ndybj6a1" dur="minima" oct="4" pname="f"/>
+                  <note xml:id="ny4z6dy2" dur="semibrevis" oct="4" pname="g"/>
+                  <barLine xml:id="bsscnig1" form="dashed"/>
+                  <note xml:id="nrltkqg1" dur="minima" num="2" numbase="3" oct="4" pname="f"/>
+                  <dot xml:id="d0jpmzl1" form="aug"/>
+                  <note xml:id="ncf756e1" dur="semiminima" oct="4" pname="d"/>
+                  <note xml:id="niyxagg" dur="minima" oct="4" pname="e"/>
+                  <note xml:id="nmil5k6" dur="semibrevis" oct="4" pname="d"/>
+                  <note xml:id="nqsz6vo1" dur="minima" oct="4" pname="c"/>
+                  <custos xml:id="cj45a4q1" oct="4" pname="d"/>
+                  <barLine xml:id="be55r8b" form="dashed"/>
+                  <sb xml:id="s2eyuaa1" facs="#zecnnye1"/>
+                  <note xml:id="nyghhpt1" dur="semibrevis" oct="4" pname="d"/>
+                  <rest xml:id="rtw994v1" dur="semibrevis"/>
+                  <note xml:id="n763f5i1" dur="semibrevis" oct="4" pname="d"/>
+                  <barLine xml:id="btr9age1" form="dashed"/>
+                  <note xml:id="n055nwu2" dur="semibrevis" oct="4" pname="d"/>
+                  <note xml:id="njxs5571" dur="minima" oct="3" pname="g"/>
+                  <note xml:id="ndwpdo51" dur="minima" oct="3" pname="a"/>
+                  <note xml:id="n5cs4u71" dur="semibrevis" oct="3" pname="b"/>
+                  <barLine xml:id="bofbnd31" form="dashed"/>
+                  <note xml:id="nd92yzo2" dur="minima" num="2" numbase="3" oct="4" pname="c"/>
+                  <dot xml:id="d8ypfl3" form="aug"/>
+                  <note xml:id="n0a1wvk1" dur="semiminima" oct="3" pname="b"/>
+                  <note xml:id="ndddplt2" dur="minima" oct="3" pname="g"/>
+                  <note xml:id="ndv6owf1" dur="minima" oct="3" pname="b"/>
+                  <note xml:id="n8uynw2" dur="minima" oct="3" pname="a"/>
+                  <note xml:id="ntnaj8u2" dur="minima" oct="3" pname="g"/>
+                  <barLine xml:id="bw0aqnr2" form="dashed"/>
+                  <note xml:id="nzgsg3e" dur="minima" num="2" numbase="3" oct="4" pname="c"/>
+                  <dot xml:id="dvm9tvq2" form="aug"/>
+                  <note xml:id="n6rs9i31" dur="semiminima" oct="3" pname="b"/>
+                  <note xml:id="nipfo8j1" dur="minima" oct="3" pname="g"/>
+                  <note xml:id="n51gqfw2" dur="minima" oct="3" pname="b"/>
+                  <note xml:id="n3jxqiw2" dur="semibrevis" oct="3" pname="a"/>
+                  <barLine xml:id="biae4vd" form="dashed"/>
+                  <note xml:id="n4z189b" dur="longa" num="3" numbase="4" oct="3" pname="g"/>
+                  <barLine xml:id="bocacp5" form="dbl"/>
+               </layer>
             </staff>
             <staff xml:id="sz61jnc1" n="4">
               <layer xml:id="l7qieja">
